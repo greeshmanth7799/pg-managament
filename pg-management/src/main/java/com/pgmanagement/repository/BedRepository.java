@@ -16,5 +16,7 @@ public interface BedRepository extends JpaRepository<Bed, Long> {
     Optional<Bed> findByBedNoAndPgId(
             String bedNo,
             Long pgId);
+    
+    List<Bed> findByRoomId(Long roomId);
 
 }

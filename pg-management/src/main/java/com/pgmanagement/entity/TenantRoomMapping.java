@@ -29,7 +29,7 @@ public class TenantRoomMapping {
 
     private LocalDate startDate;
 
-//    private LocalDate endDate;
+    private LocalDate endDate;
 
     private String status;
 
@@ -76,13 +76,13 @@ public class TenantRoomMapping {
 		this.startDate = startDate;
 	}
 
-//	public LocalDate getEndDate() {
-//		return endDate;
-//	}
+	public LocalDate getEndDate() {
+		return endDate;
+	}
 
-//	public void setEndDate(LocalDate endDate) {
-//		this.endDate = endDate;
-//	}
+	public void setEndDate(LocalDate endDate) {
+		this.endDate = endDate;
+	}
 
 	public String getStatus() {
 		return status;

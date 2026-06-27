@@ -77,7 +77,7 @@ public class BedService {
         return savedBed;
     }
     
-    private void updateRoomOccupancyCounters(Room room) {
+    public void updateRoomOccupancyCounters(Room room) {
         // 1. Find all beds assigned to this specific room
         List<Bed> allBedsInRoom = bedRepository.findAll().stream()
                 .filter(b -> b.getRoom().getId().equals(room.getId()))
